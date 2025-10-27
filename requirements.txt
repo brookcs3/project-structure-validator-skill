@@ -1,0 +1,8 @@
+# Project Structure Validator
+# 
+# No external dependencies required for core functionality!
+# All scripts use Python standard library only.
+#
+# Optional dependencies for development:
+# pytest>=7.0.0  # For running tests
+# black>=22.0.0  # For code formatting
